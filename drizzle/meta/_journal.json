@@ -8,6 +8,13 @@
       "when": 1795572997654,
       "tag": "0000_naive_ender_wiggin",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797638400000,
+      "tag": "0001_guest_meals",
+      "breakpoints": true
     }
   ]
 }
