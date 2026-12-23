@@ -19,12 +19,15 @@ export const wedding = {
  partyMembers:[
   {name:'Demi & Monica',role:'Pais do noivo',image:'/assets/wedding/wedding-party/demi-monica.jpeg'},
   {name:'Makayla & Cory',role:'Pessoas especiais',image:'/assets/wedding/wedding-party/makayla-cory.jpeg'},
-  {name:'Padrinhos',role:'Pessoas especiais',image:'/assets/wedding/wedding-party/wedding-party-couple.jpeg'},
   {name:'Ana',role:'Pessoas especiais',image:'/assets/wedding/wedding-party/ana.jpeg'},
   {name:'Bia',role:'Pessoas especiais',image:'/assets/wedding/wedding-party/bia.jpeg'},
   {name:'Melanie & Brian',role:'Daminha e pajem',image:'/assets/wedding/wedding-party/melanie-brian.jpeg'},
   {name:'Padrinho e daminha',role:'Padrinho e daminha',image:'/assets/wedding/wedding-party/groomsman-flower-girl.webp'},
   {name:'Andre & Mariza',role:'Pessoas especiais',image:'/assets/wedding/wedding-party/special-couple.jpeg'},
+ ],
+ previewPartyMembers:[
+  {name:null,role:'Madrinha da Bianca · identificação pendente',image:'/fotos/madrinha-previa.png',crop:'center 35%'},
+  {name:null,role:'Vínculo pendente',image:'/fotos/casal.webp',crop:'center 40%'},
  ],
  registryUrl:'https://registry.theknot.com/bianca-sanderson-mathew-toledo-april-2027-fl/80199432',
  planner:'Neide Lima', plannerPhone:'+1 (617) 645-3721',

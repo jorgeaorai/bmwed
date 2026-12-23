@@ -1,0 +1,29 @@
+Atualize o projeto existente do Wedsite de Bianca & Mathew. Preserve o layout aprovado, as fontes, flores, cores, animações, navegação e RSVP. Implemente as alterações no código e valide o resultado localmente. Não publique. Mantenha os prints de referencias/ fora da pasta pública e do build.
+
+1. Pessoas especiais
+Compare os cards com referencias/remover.webp. Remova apenas o card do casal em frente à cachoeira com legenda “Padrinhos”. O nome Makayla & Cory aparece acima e pode pertencer ao card anterior. Não use esse nome como critério de exclusão. Se a foto não corresponder claramente, sinalize a dúvida. Reorganize a grade sem espaços vazios.
+Prepare entradas no modelo de dados existente para fotos/madrinha-previa.png (madrinha de Bianca, recorte provisório) e fotos/casal.webp (identificação e vínculo pendentes). Exiba essas entradas somente em prévia local até confirmar nomes, vínculo do casal e foto original da madrinha. Preserve os rostos no enquadramento. Deixe fácil acrescentar os pais da noiva e os tios quando chegarem as fotos. Não exiba cards vazios nem invente nomes.
+
+2. Horário
+Confira FAQ, programação, convite e contagem regressiva. Relate divergências e mantenha os horários atuais até receber a correção da noiva. Não altere a data.
+
+3. Nossa história
+Substitua a história atual pelos cinco parágrafos abaixo, sem duplicar o título.
+
+Nossa história começou em uma academia de artes marciais, onde Deus cruzou nossos caminhos. Mathew levou um ano inteiro para convidar Bianca para sair e, aparentemente, até a mãe dela percebeu algo antes que ela mesma desconfiasse!
+
+Nosso primeiro encontro foi no Disney Springs, onde passamos horas conversando sem nunca faltar assunto. Nem mesmo um pé quebrado e um par de muletas foram capazes de nos impedir. Ao final daquele dia, já éramos namorados. Pelo visto, um dia juntos não foi o suficiente!
+
+Ao longo da nossa caminhada, aprendemos que o amor vai além de um sentimento. É a escolha diária de ouvir, crescer e servir um ao outro, tanto nos momentos mais bonitos quanto nos mais difíceis, mantendo sempre Deus no centro do nosso relacionamento.
+
+Em maio de 2026, cercados pela nossa família, durante a festa de formatura da Bianca, ficamos noivos. O que começou como a celebração de uma conquista se transformou no início de uma nova aventura juntos.
+
+Embora o futuro reserve muitas incertezas, encontramos paz em saber que temos Deus para nos guiar e um ao outro para nos apoiar. E, de todas as aventuras que a vida nos reserva, a nossa favorita será envelhecer juntos.
+
+4. Antes do FAQ, inclua a seção “Vamos dançar?”
+Texto sugerido: “Na nossa festa, queremos todo mundo na pista! Que tal ensaiar o Electric Slide com a gente? Dê o play, aprenda os passos e venha dançar conosco no grande dia!”
+Incorpore Electric Slide Line Dance Instruction em player responsivo 16:9, com título acessível, carregamento sob demanda e sem autoplay. Mantenha o link “Assistir no YouTube” visível mesmo se o player falhar. Confira o vídeo com referencias/danca.webp.
+https://youtu.be/17ViCtd-dt4
+
+5. Validação
+Atualize também a versão em inglês pelo sistema de idiomas existente, traduzindo a história e a seção de dança com naturalidade. Teste a troca de idioma, o FAQ, o vídeo, os cards e o RSVP sem enviar confirmações reais. Revise celular e desktop e execute o build. Informe arquivos alterados, testes realizados e pendências.
